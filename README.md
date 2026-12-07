@@ -11,5 +11,5 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1365](https://github.com/Rick1330/ibex-harness/issues/1365#issuecomment-7449835144) in [Rick1330/ibex-harness](https://github.com/Rick1330/ibex-harness)
+1. 🗣 Commented on [#1374](https://github.com/Rick1330/ibex-harness/issues/1374#issuecomment-7474044886) in [Rick1330/ibex-harness](https://github.com/Rick1330/ibex-harness)
 <!--END_SECTION:activity-->
