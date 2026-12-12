@@ -11,5 +11,5 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1389](https://github.com/Rick1330/ibex-harness/pull/1389) in [Rick1330/ibex-harness](https://github.com/Rick1330/ibex-harness)
+1. 💪 Opened PR [#1418](https://github.com/Rick1330/ibex-harness/pull/1418) in [Rick1330/ibex-harness](https://github.com/Rick1330/ibex-harness)
 <!--END_SECTION:activity-->
