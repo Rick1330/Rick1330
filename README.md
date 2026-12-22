@@ -11,5 +11,5 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#1521](https://github.com/Rick1330/ibex-harness/issues/1521) in [Rick1330/ibex-harness](https://github.com/Rick1330/ibex-harness)
+1. 💪 Opened PR [#1545](https://github.com/Rick1330/ibex-harness/pull/1545) in [Rick1330/ibex-harness](https://github.com/Rick1330/ibex-harness)
 <!--END_SECTION:activity-->
